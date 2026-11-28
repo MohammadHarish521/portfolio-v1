@@ -19,7 +19,7 @@ const figtree = Figtree({
 });
 
 export const metadata: Metadata = {
-  title: "Mohammad Harish | Ghostwriter for Founders",
+  title: "Harish | Ghostwriter for Founders",
   description: "I help founders turn what they know and what they’re building into posts for X through shadoWritesX.",
 };
 

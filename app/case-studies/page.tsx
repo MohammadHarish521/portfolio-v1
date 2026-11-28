@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "Ghostwriting case studies | Mohammad Harish",
+  title: "Ghostwriting case studies | Harish",
   description: "Two founders share the results of their ghostwriting work with shadoWritesX on X.",
 };
 

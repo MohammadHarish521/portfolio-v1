@@ -3,7 +3,7 @@ import Link from "next/link";
 import Navbar from "@/components/Navbar";
 
 export const metadata: Metadata = {
-  title: "Reviving a Web3 founder’s X account | Mohammad Harish",
+  title: "Reviving a Web3 founder’s X account | Harish",
   description: "A 30-day ghostwriting case study following five posts from a founder’s personal story to a practical teaching thread.",
 };
 
@@ -38,7 +38,7 @@ export default function CaseStudy() {
         <Link href="/case-studies" className="text-sm text-blue-400 hover:underline">← All case studies</Link>
         <article className="mt-10 space-y-12">
           <header className="max-w-3xl space-y-4">
-            <p className="text-sm font-medium text-orange-400">Current client · First 30 days · Mohammad Harish</p>
+            <p className="text-sm font-medium text-orange-400">Current client · First 30 days · Harish</p>
             <h1 className="text-4xl tracking-tight text-white md:text-6xl">Reviving a Web3 founder’s X account</h1>
             <p className="text-lg leading-relaxed">One of my current clients is a Web3 developer and founder who had posted on and off for years. The account’s growth had flattened, even as the founder gained skills and won clients. During our first 30 days working together, we turned those experiences into posts other builders could learn from.</p>
           </header>
