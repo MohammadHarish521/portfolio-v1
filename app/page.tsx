@@ -1,3 +1,4 @@
+import { ArrowRight } from "lucide-react";
 import Link from "next/link";
 import Contact from "@/components/Contact";
 import ContributionGraph from "@/components/ContributionGraph";
@@ -56,8 +57,12 @@ export default function Home() {
             building through content written in their voice.
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">
-            <Link className="rounded-lg bg-orange-400 px-4 py-2 font-semibold text-neutral-950 hover:bg-orange-300" href="/case-studies/web3-founder">
+            <Link
+              href="/case-studies/web3-founder"
+              className="inline-flex items-center gap-2 rounded-sm py-2 font-medium text-neutral-100 underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-orange-400"
+            >
               Current client case study
+              <ArrowRight aria-hidden="true" className="size-4 text-orange-400" />
             </Link>
             <Link className="text-blue-400 underline-offset-4 hover:underline" href="/case-studies">
               All case studies
