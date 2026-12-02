@@ -14,14 +14,18 @@ const studies = [
     href: "/case-studies/web3-founder",
     period: "Current client · First 30 days",
     summary: "A Web3 founder returned to regular posting with a five-post sequence about freelancing and building. In our first 30 days together, the account recorded 504,900 impressions and 3,900 bookmarks.",
+    linkLabel: "Read the full Web3 founder case study",
     accent: "text-orange-400",
     outcome: { label: "Bookmarks", value: "3.9K" },
     impressions: "504.9K",
   },
   {
-    title: "Growing a founder’s audience",
+    title: "Growing Tarang Agarwal’s audience",
+    href: "/case-studies/tarang",
+    linkLabel: "Read Tarang’s case study",
     period: "October 15 – November 14, 2026",
-    summary: "Over the reporting period, the first founder’s account gained 2,000 new follows. The account’s posts appeared 357,400 times on X.",
+    summary:
+      "Tarang Agarwal builds Shopify apps. From October 15 to November 14, the account recorded 357,400 impressions and 2,000 new follows. His October income post has been seen 151,000 times.",
     accent: "text-green-400",
     outcome: { label: "New follows", value: "2K" },
     impressions: "357.4K",
@@ -42,7 +46,7 @@ export default function CaseStudiesPage() {
             their own voice. Two clients shared these results from their X accounts.
           </p>
         </header>
-        {studies.map(({ title, period, summary, accent, outcome, impressions, href }) => (
+        {studies.map(({ title, period, summary, accent, outcome, impressions, href, linkLabel }) => (
           <article key={title} className="grid gap-6 border-t border-white/10 py-10 md:grid-cols-[minmax(0,1fr)_16rem] md:gap-12">
             <div>
               <p className={`mb-3 flex items-center gap-3 text-sm font-medium ${accent}`}>
@@ -51,9 +55,9 @@ export default function CaseStudiesPage() {
               </p>
               <h2 className="text-3xl font-light tracking-tight text-white">{title}</h2>
               <p className="mt-4 max-w-xl leading-relaxed text-neutral-400">{summary}</p>
-              {href && (
+              {href && linkLabel && (
                 <Link href={href} className="mt-5 inline-block text-sm text-blue-400 underline-offset-4 hover:underline">
-                  Read the full Web3 founder case study
+                  {linkLabel}
                 </Link>
               )}
             </div>

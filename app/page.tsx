@@ -64,6 +64,13 @@ export default function Home() {
               Current client case study
               <ArrowRight aria-hidden="true" className="size-4 text-orange-400" />
             </Link>
+            <Link
+              href="/case-studies/tarang"
+              className="inline-flex items-center gap-2 rounded-sm py-2 font-medium text-neutral-100 underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-400"
+            >
+              Tarang’s case study
+              <ArrowRight aria-hidden="true" className="size-4 text-green-400" />
+            </Link>
             <Link className="text-blue-400 underline-offset-4 hover:underline" href="/case-studies">
               All case studies
             </Link>
