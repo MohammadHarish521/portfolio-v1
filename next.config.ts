@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return [
+      {
+        source: "/case-studies/tarang",
+        destination: "/case-studies/shopify-founder",
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

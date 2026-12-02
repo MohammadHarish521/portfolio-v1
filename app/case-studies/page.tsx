@@ -20,12 +20,12 @@ const studies = [
     impressions: "504.9K",
   },
   {
-    title: "Growing Tarang Agarwal’s audience",
-    href: "/case-studies/tarang",
-    linkLabel: "Read Tarang’s case study",
+    title: "Growing a Shopify founder’s audience",
+    href: "/case-studies/shopify-founder",
+    linkLabel: "Read the Shopify founder case study",
     period: "October 15 – November 14, 2026",
     summary:
-      "Tarang Agarwal builds Shopify apps. From October 15 to November 14, the account recorded 357,400 impressions and 2,000 new follows. His October income post has been seen 151,000 times.",
+      "A Shopify founder returned to regular posting. From October 15 to November 14, the account recorded 357,400 impressions and 2,000 new follows. His October income post has been seen 151,000 times.",
     accent: "text-green-400",
     outcome: { label: "New follows", value: "2K" },
     impressions: "357.4K",
